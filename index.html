@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paradigm Pet Professionals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">🐾 Paradigm Pet Professionals</a>
+            <ul class="nav-menu">
+                <li class="nav-item active"><a href="#" onclick="showPage('home')">Home</a></li>
+                <li class="nav-item"><a href="#" onclick="showPage('dogs')">Dog Owners</a></li>
+                <li class="nav-item"><a href="#" onclick="showPage('cats')">Cat Owners</a></li>
+                <li class="nav-item"><a href="#" onclick="showPage('birds')">Bird Owners</a></li>
+            </ul>
+            <button class="cta-button" onclick="showModal('consultation')">Book Consultation</button>
+        </nav>
+    </header>
+
+    <!-- Home Page -->
+    <main id="home" class="main-content active">
+        <div class="breadcrumb">
+            <nav class="breadcrumb-nav">
+                <span>Home</span>
+            </nav>
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <h1>Welcome to Paradigm Pet Professionals</h1>
+                <p>Evidence-based pet care advice for every pet lover. Our pet experts—or "Pexperts"—have been working with pet owners and professionals alike for the past twelve years.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="showModal('consultation')">Get Started</button>
+                    <button class="btn-secondary" onclick="scrollToSection('services')">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pet Categories -->
+        <section class="pet-categories">
+            <div class="section-container">
+                <h2 class="section-title">Find Care for Your Pet</h2>
+                <p class="section-subtitle">Browse our comprehensive care guides by pet type</p>
+                
+                <div class="categories-grid">
+                    <div class="category-card" onclick="showPage('dogs')">
+                        <div class="category-icon">🐕</div>
+                        <h3>Dog Care</h3>
+                        <p>Training, nutrition, and health tips for your canine companion</p>
+                        <button class="btn-primary">Learn More</button>
+                    </div>
+                    
+                    <div class="category-card" onclick="showPage('cats')">
+                        <div class="category-icon">🐱</div>
+                        <h3>Cat Care</h3>
+                        <p>Behavior, grooming, and indoor care for your feline friend</p>
+                        <button class="btn-primary">Learn More</button>
+                    </div>
+                    
+                    <div class="category-card new" onclick="showPage('birds')">
+                        <div class="category-icon">🦜</div>
+                        <h3>Bird Care</h3>
+                        <p>Housing, diet, and behavior for your feathered companions</p>
+                        <button class="btn-primary">Explore Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="section-container">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Professional pet care guidance tailored to your needs</p>
+                
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">👥</div>
+                        <div>
+                            <h3>Individual Consultations</h3>
+                            <p>One-on-one personalized advice for your specific pet's needs, behavior, and health concerns.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">💻</div>
+                        <div>
+                            <h3>Virtual Consultations</h3>
+                            <p>Connect with our experts from the comfort of your home through secure video calls.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">📚</div>
+                        <div>
+                            <h3>Group Presentations</h3>
+                            <p>Educational sessions for veterinary professionals, shelters, and breeding facilities.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-item">
+                        <div class="service-icon">🏠</div>
+                        <div>
+                            <h3>Adoption Guidance</h3>
+                            <p>Complete support through the pet adoption process, from selection to bringing them home.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="form-container">
+                <h2 class="section-title">Ready to Get Started?</h2>
+                <p class="section-subtitle">Contact us today to schedule your consultation</p>
+                <button class="btn-primary" onclick="showModal('consultation')" style="display: block; margin: 2rem auto;">Request Consultation</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Dog Owners Page -->
+    <main id="dogs" class="main-content">
+        <div class="breadcrumb">
+            <nav class="breadcrumb-nav">
+                <a href="#" onclick="showPage('home')">Home</a> > <span>Dog Owners</span>
+            </nav>
+        </div>
+
+        <div class="pet-hero">
+            <div class="section-container">
+                <h1>Complete Dog Care Guide</h1>
+                <p>Everything you need to know to keep your canine companion healthy, happy, and well-behaved</p>
+            </div>
+        </div>
+
+        <section class="pet-page">
+            <div class="section-container">
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h3>Training & Behavior</h3>
+                        <p>Effective training techniques for puppies and adult dogs. Learn positive reinforcement methods, house training, basic commands, and how to address behavioral issues like excessive barking or jumping.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Basic obedience training</li>
+                            <li>House training strategies</li>
+                            <li>Socialization techniques</li>
+                            <li>Behavioral problem solving</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Nutrition & Diet</h3>
+                        <p>Proper nutrition is essential for your dog's health. Learn about breed-specific dietary needs, feeding schedules, healthy treats, and foods to avoid.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Age-appropriate feeding</li>
+                            <li>Portion control guidelines</li>
+                            <li>Special dietary requirements</li>
+                            <li>Toxic foods to avoid</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Health & Wellness</h3>
+                        <p>Regular health care keeps your dog thriving. Understand vaccination schedules, common health issues, dental care, and when to consult your veterinarian.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Vaccination schedules</li>
+                            <li>Parasite prevention</li>
+                            <li>Dental hygiene</li>
+                            <li>Exercise requirements</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Grooming & Care</h3>
+                        <p>Regular grooming keeps your dog comfortable and healthy. Learn about brushing techniques, bathing frequency, nail trimming, and breed-specific grooming needs.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Brushing and coat care</li>
+                            <li>Bathing best practices</li>
+                            <li>Nail and ear care</li>
+                            <li>Seasonal grooming tips</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="btn-primary" onclick="showModal('consultation')">Get Personalized Dog Care Advice</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cat Owners Page -->
+    <main id="cats" class="main-content">
+        <div class="breadcrumb">
+            <nav class="breadcrumb-nav">
+                <a href="#" onclick="showPage('home')">Home</a> > <span>Cat Owners</span>
+            </nav>
+        </div>
+
+        <div class="pet-hero">
+            <div class="section-container">
+                <h1>🐱 Complete Cat Care Guide</h1>
+                <p>Essential information for keeping your feline friend healthy, content, and well-cared for</p>
+            </div>
+        </div>
+
+        <section class="pet-page">
+            <div class="section-container">
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h3>🏠 Indoor Living</h3>
+                        <p>Create a safe and enriching indoor environment for your cat. Learn about litter box management, scratching posts, climbing structures, and environmental enrichment.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Litter box placement and cleaning</li>
+                            <li>Safe indoor plants</li>
+                            <li>Vertical space utilization</li>
+                            <li>Interactive toys and puzzles</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🎭 Behavior & Psychology</h3>
+                        <p>Understand your cat's natural behaviors and communication. Learn to interpret body language, address behavioral issues, and strengthen your bond.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Cat body language</li>
+                            <li>Stress management</li>
+                            <li>Multi-cat households</li>
+                            <li>Territorial behaviors</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🍽️ Nutrition & Feeding</h3>
+                        <p>Proper feline nutrition for all life stages. Understand wet vs. dry food, feeding schedules, weight management, and special dietary considerations.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Life stage nutrition</li>
+                            <li>Wet vs. dry food benefits</li>
+                            <li>Weight management</li>
+                            <li>Hydration importance</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>⚕️ Health Monitoring</h3>
+                        <p>Early detection of health issues is crucial. Learn about preventive care, common feline diseases, vaccination schedules, and signs that warrant veterinary attention.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Regular health checkups</li>
+                            <li>Dental health maintenance</li>
+                            <li>Senior cat care</li>
+                            <li>Emergency warning signs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="btn-primary" onclick="showModal('consultation')">Get Expert Cat Care Guidance</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bird Owners Page (New) -->
+    <main id="birds" class="main-content">
+        <div class="breadcrumb">
+            <nav class="breadcrumb-nav">
+                <a href="#" onclick="showPage('home')">Home</a> > <span>Bird Owners</span>
+            </nav>
+        </div>
+
+        <div class="pet-hero" style="background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);">
+            <div class="section-container">
+                <h1>🦜 Complete Bird Care Guide</h1>
+                <p><strong>NEW!</strong> Comprehensive care information for your feathered companions</p>
+            </div>
+        </div>
+
+        <section class="pet-page">
+            <div class="section-container">
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h3>🏠 Housing & Environment</h3>
+                        <p>Create the perfect living space for your bird. Learn about cage sizing, perch variety, environmental enrichment, and safe room setup for out-of-cage time.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Appropriate cage dimensions</li>
+                            <li>Perch materials and placement</li>
+                            <li>Temperature and humidity control</li>
+                            <li>Safe room bird-proofing</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🌾 Diet & Nutrition</h3>
+                        <p>Proper avian nutrition goes beyond seeds. Understand species-specific dietary needs, fresh food introduction, supplements, and toxic foods to avoid.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Species-specific diets</li>
+                            <li>Fresh fruits and vegetables</li>
+                            <li>Pellet vs. seed diets</li>
+                            <li>Dangerous foods to avoid</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🧠 Behavior & Training</h3>
+                        <p>Birds are intelligent creatures requiring mental stimulation. Learn about natural behaviors, training techniques, socialization, and addressing behavioral issues.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Positive reinforcement training</li>
+                            <li>Foraging opportunities</li>
+                            <li>Social interaction needs</li>
+                            <li>Preventing behavioral problems</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🏥 Health & Veterinary Care</h3>
+                        <p>Birds hide illness well, making preventive care essential. Understand signs of illness, finding an avian veterinarian, and maintaining optimal health.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Finding avian-certified vets</li>
+                            <li>Signs of illness</li>
+                            <li>Preventive health measures</li>
+                            <li>Emergency first aid</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>🌟 Species-Specific Care</h3>
+                        <p>Different bird species have unique requirements. Get targeted advice for parrots, cockatiels, canaries, finches, and other popular companion birds.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Large parrot care</li>
+                            <li>Cockatiel essentials</li>
+                            <li>Canary and finch care</li>
+                            <li>Exotic species needs</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>✂️ Grooming & Maintenance</h3>
+                        <p>Keep your bird healthy and comfortable with proper grooming. Learn about wing clipping, nail trimming, bathing, and feather care.</p>
+                        <ul style="margin-top: 1rem; padding-left: 1.5rem;">
+                            <li>Safe bathing methods</li>
+                            <li>Nail and beak care</li>
+                            <li>Wing clipping considerations</li>
+                            <li>Molting support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="btn-primary" onclick="showModal('consultation')">Get Specialized Bird Care Consultation</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Paradigm Pet Professionals</h3>
+                <p>Evidence-based pet care since 2012</p>
+                <p>Our mission is to offer resources to help you care for your furry, scaly, feathery, and slimy loved ones.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#" onclick="showModal('consultation')">Virtual Consultations</a>
+                <a href="#" onclick="showModal('consultation')">Individual Sessions</a>
+                <a href="#" onclick="showModal('consultation')">Group Presentations</a>
+                <a href="#" onclick="showModal('consultation')">Adoption Guidance</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Pet Care</h3>
+                <a href="#" onclick="showPage('dogs')">Dog Care</a>
+                <a href="#" onclick="showPage('cats')">Cat Care</a>
+                <a href="#" onclick="showPage('birds')">Bird Care</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <a href="#" onclick="showModal('consultation')">Contact Us</a>
+                <a href="#">About Our Team</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Paradigm Pet Professionals. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Consultation Modal -->
+    <div id="consultationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request Virtual Consultation</h2>
+                <button class="close-btn" onclick="closeModal('consultation')">&times;</button>
+            </div>
+            
+            <p style="margin-bottom: 1.5rem; color: #666;">Fill out the form below to request a consultation. We will contact you within 48 hours to schedule your session. All fields are required.</p>
+            
+            <form class="contact-form" onsubmit="submitForm(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name <span class="required">*</span></label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name <span class="required">*</span></label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="timezone">Time Zone <span class="required">*</span></label>
+                    <select id="timezone" name="timezone" required>
+                        <option value="">Select your time zone</option>
+                        <option value="EST">Eastern Standard Time (EST)</option>
+                        <option value="CST">Central Standard Time (CST)</option>
+                        <option value="MST">Mountain Standard Time (MST)</option>
+                        <option value="PST">Pacific Standard Time (PST)</option>
+                        <option value="AKST">Alaska Standard Time (AKST)</option>
+                        <option value="HST">Hawaii Standard Time (HST)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="petType">Pet Type <span class="required">*</span></label>
+                    <select id="petType" name="petType" required>
+                        <option value="">Select your pet type</option>
+                        <option value="dog">Dog</option>
+                        <option value="cat">Cat</option>
+                        <option value="bird">Bird</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="petName">Pet Name</label>
+                    <input type="text" id="petName" name="petName">
+                </div>
+                
+                <div class="form-group">
+                    <label for="petAge">Pet Age</label>
+                    <input type="text" id="petAge" name="petAge" placeholder="e.g., 2 years, 6 months">
+                </div>
+                
+                <div class="form-group">
+                    <label for="consultationType">Consultation Type <span class="required">*</span></label>
+                    <select id="consultationType" name="consultationType" required>
+                        <option value="">Select consultation type</option>
+                        <option value="general">General Pet Care</option>
+                        <option value="behavioral">Behavioral Issues</option>
+                        <option value="nutrition">Nutrition & Diet</option>
+                        <option value="health">Health Concerns</option>
+                        <option value="training">Training Guidance</option>
+                        <option value="adoption">Pre-Adoption Consultation</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Describe your concerns or questions <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Please provide details about what you'd like to discuss during the consultation..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="preferredTime">Preferred Consultation Time</label>
+                    <select id="preferredTime" name="preferredTime">
+                        <option value="">Select preferred time</option>
+                        <option value="morning">Morning (9 AM - 12 PM)</option>
+                        <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                        <option value="evening">Evening (5 PM - 8 PM)</option>
+                        <option value="flexible">Flexible</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Submit Consultation Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Navigation functionality
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.main-content');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update navigation active state
+            const navItems = document.querySelectorAll('.nav-item');
+            navItems.forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Set active navigation item
+            const navMap = {
+                'home': 0,
+                'dogs': 1,
+                'cats': 2,
+                'birds': 3,
+            };
+            
+            if (navMap.hasOwnProperty(pageId)) {
+                navItems[navMap[pageId]].classList.add('active');
+            }
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Modal functionality
+        function showModal(modalType) {
+            const modal = document.getElementById(modalType + 'Modal');
+            if (modal) {
+                modal.style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalType) {
+            const modal = document.getElementById(modalType + 'Modal');
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        }
+
+        // Smooth scroll functionality
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Form submission
+        function submitForm(event) {
+            event.preventDefault();
+            
+            // Basic form validation
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            // Check required fields
+            const requiredFields = form.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    isValid = false;
+                    field.style.borderColor = '#dc3545';
+                } else {
+                    field.style.borderColor = '#28a745';
+                }
+            });
+            
+            if (isValid) {
+                // Simulate form submission
+                alert('Thank you for your consultation request! We will contact you within 48 hours to schedule your session.');
+                form.reset();
+                closeModal('consultation');
+                
+                // Reset field colors
+                requiredFields.forEach(field => {
+                    field.style.borderColor = '';
+                });
+            } else {
+                alert('Please fill out all required fields.');
+            }
+        }
+
+        // Add loading states and hover effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add click effects to buttons
+            const buttons = document.querySelectorAll('button, .btn-primary, .btn-secondary');
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+
+            // Add form field focus effects
+            const formFields = document.querySelectorAll('input, select, textarea');
+            formFields.forEach(field => {
+                field.addEventListener('focus', function() {
+                    this.style.borderColor = '#007bff';
+                    this.style.boxShadow = '0 0 0 3px rgba(0, 123, 255, 0.1)';
+                });
+                
+                field.addEventListener('blur', function() {
+                    this.style.borderColor = '';
+                    this.style.boxShadow = '';
+                });
+            });
+        });
+
+        // Add keyboard navigation support
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const openModal = document.querySelector('.modal[style*="block"]');
+                if (openModal) {
+                    openModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
